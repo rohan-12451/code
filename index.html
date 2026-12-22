@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohan Charcha — AR/VR, 3D Animator, UI/UX &amp; AI/ML Portfolio</title>
+  <meta
+    name="description"
+    content="Pure HTML & CSS portfolio of Rohan Charcha — B.Tech CSE (AI & ML) student at NIST University, NIT Rourkela AR/VR Research Intern, Blender 3D Animator, Unity Game Developer, and UI/UX Designer."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure CSS Theme & Mobile Menu State -->
+  <input type="checkbox" id="theme-switch" class="state-toggle" aria-label="Toggle light or dark theme" />
+  <input type="checkbox" id="menu-switch" class="state-toggle" aria-label="Toggle mobile navigation menu" />
+
+  <div class="site-shell">
+    <!-- Ambient Background Glows -->
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Rohan Charcha Home">
+          <span class="brand-badge">RC</span>
+          <span class="brand-text">Rohan<span class="accent">.</span></span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <label for="theme-switch" class="icon-btn" title="Toggle Light / Dark Mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+            </svg>
+          </label>
+
+          <a href="#contact" class="btn btn-sm btn-outline hide-mobile">Hire Me</a>
+
+          <label for="menu-switch" class="icon-btn menu-toggle" title="Open Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="status-pill">
+              <span class="pulse-dot"></span>
+              <span>Open to AR/VR, 3D &amp; AI/ML Opportunities</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I’m <span class="gradient-text">Rohan Charcha</span>
+            </h1>
+
+            <p class="hero-roles">
+              AR/VR · 3D Animator · UI/UX Designer (Figma) · Game Dev · AI &amp; ML
+            </p>
+
+            <p class="hero-bio">
+              B.Tech CSE (AI &amp; ML) student at <strong>NIST University</strong> and
+              <strong>NIT Rourkela Research Intern</strong> crafting immersive AR/VR worlds,
+              real-time Digital Twins, Blender 3D animations, OpenCV tools, and interactive UI/UX designs.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">Explore Projects</a>
+              <a href="#research" class="btn btn-secondary">NITRKL Research</a>
+              <a href="mailto:rohancharcha@gmail.com" class="btn btn-ghost">Email Me</a>
+            </div>
+
+            <div class="hero-meta">
+              <span class="meta-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                Ganjam, Odisha, India — 761008
+              </span>
+              <a href="mailto:rohancharcha@gmail.com" class="meta-item meta-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                rohancharcha@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <!-- Pure CSS Rotating 3D Cube -->
+            <div class="cube-stage" aria-hidden="true">
+              <div class="cube">
+                <div class="face front">AR/VR</div>
+                <div class="face back">AI/ML</div>
+                <div class="face right">3D</div>
+                <div class="face left">UI/UX</div>
+                <div class="face top">UNITY</div>
+                <div class="face bottom">CV</div>
+              </div>
+            </div>
+
+            <div class="profile-summary">
+              <div class="avatar-ring">
+                <div class="avatar-core">RC</div>
+              </div>
+              <div>
+                <h2>Rohan Charcha</h2>
+                <p class="mono-subtle">NIST University · 2024–2028</p>
+              </div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-box">
+                <div class="stat-value">50+</div>
+                <div class="stat-label">Posters &amp; Designs</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value">10+</div>
+                <div class="stat-label">3D Blender Projects</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value">3</div>
+                <div class="stat-label">NITRKL Research Studies</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-value">8.0</div>
+                <div class="stat-label">B.Tech CGPA</div>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a class="social-pill" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a class="social-pill" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="social-pill" href="https://portfolio-r67t.onrender.com/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Education -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">About Me</span>
+            <h2 class="section-title">Bridging Spatial Computing, Visual Design &amp; AI</h2>
+            <p class="section-subtitle">
+              I work at the intersection of AR/VR, 3D animation, game development, interactive UI/UX design,
+              and Python/OpenCV computer vision—turning ideas into playable, visual, and practical experiences.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="glass-card">
+              <h3>Core Strengths</h3>
+              <ul class="check-list">
+                <li>Hands-on AR/VR development experience, including real-time 3D environments and immersive scene design.</li>
+                <li>Strong 3D animation and modelling foundation in Blender, from concept through final render.</li>
+                <li>UI/UX design proficiency across Figma, Adobe XD, and Canva for interactive product interfaces.</li>
+                <li>Proven ability to lead technical workshops and communicate complex concepts clearly to peer groups.</li>
+                <li>Solid programming fundamentals (C, C++, C#, Java, Python) supporting technical and game-logic development.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card">
+              <h3>Education</h3>
+              <div class="edu-list">
+                <div class="edu-item highlight">
+                  <div class="edu-top">
+                    <strong>B.Tech — CSE (AI &amp; Machine Learning)</strong>
+                    <span class="edu-score">CGPA: 8.0</span>
+                  </div>
+                  <div class="edu-school">NIST University, Berhampur, Odisha</div>
+                  <div class="edu-period">Aug 2024 – 2028 (Ongoing)</div>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-top">
+                    <strong>Senior Secondary (XII) — Science</strong>
+                    <span class="edu-score">60.6%</span>
+                  </div>
+                  <div class="edu-school">Assembly of God Church School, Ukhra, West Bengal</div>
+                  <div class="edu-period">2022 – 2024</div>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-top">
+                    <strong>Secondary (X)</strong>
+                    <span class="edu-score">75%</span>
+                  </div>
+                  <div class="edu-school">Assembly of God Church School, Ukhra, West Bengal</div>
+                  <div class="edu-period">2012 – 2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NIT Rourkela Research Spotlight (Pure CSS Tabs) -->
+      <section class="section section-alt" id="research">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Research Spotlight</span>
+            <h2 class="section-title">NIT Rourkela Internship — VR, Biosignals &amp; Digital Twin</h2>
+            <p class="section-subtitle">
+              18 May – 17 July · Built immersive safety research environments and real-time risk assessment systems
+              using <strong>C#</strong>, <strong>Blender</strong>, and <strong>Unity (AR/VR)</strong>.
+            </p>
+          </div>
+
+          <div class="css-tabs">
+            <input type="radio" name="research-tab" id="res-1" class="tab-radio" checked />
+            <input type="radio" name="research-tab" id="res-2" class="tab-radio" />
+            <input type="radio" name="research-tab" id="res-3" class="tab-radio" />
+
+            <div class="research-tab-labels" role="tablist" aria-label="NIT Rourkela Research Studies">
+              <label for="res-1" class="research-tab">01 · Urban Road Safety (VR)</label>
+              <label for="res-2" class="research-tab">02 · Construction Safety (VR)</label>
+              <label for="res-3" class="research-tab">03 · Laser Lithography Digital Twin</label>
+            </div>
+
+            <div class="research-panels">
+              <article class="glass-card research-panel panel-1">
+                <span class="tag-pill">NIT Rourkela · VR &amp; Biosignals</span>
+                <h3>Urban Road Infrastructure &amp; Hazard Identification in Immersive VR</h3>
+                <p class="research-summary">
+                  Examines how urban road infrastructure affects hazard identification using immersive
+                  Virtual Reality (VR) paired with EEG, ECG, and emotional state measurements.
+                </p>
+                <ul class="check-list">
+                  <li>Participants experience varied road conditions and hazards while brain activity (EEG), heart response (ECG), and emotions are recorded.</li>
+                  <li>Found that poorly designed roads increase stress and cognitive workload while reducing hazard detection accuracy.</li>
+                  <li>Demonstrates that fusing EEG, ECG, and VR emotional data provides stronger prediction than any single measure alone.</li>
+                  <li>Recommends safer road designs, improved pedestrian guidance, VR-based safety training, and intelligent monitoring systems.</li>
+                </ul>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">Virtual Reality</span>
+                  <span class="chip">EEG</span>
+                  <span class="chip">ECG</span>
+                  <span class="chip">Human Factors</span>
+                </div>
+              </article>
+
+              <article class="glass-card research-panel panel-2">
+                <span class="tag-pill">NIT Rourkela · Safety AI</span>
+                <h3>Predicting Workers’ Hazard Recognition Using VR, EEG &amp; ECG</h3>
+                <p class="research-summary">
+                  Focuses on improving construction safety by predicting workers’ hazard-recognition performance
+                  inside realistic VR scenarios monitored with physiological sensors.
+                </p>
+                <ul class="check-list">
+                  <li>Workers experience lifelike construction hazards in VR while brain activity, heart rate, and behavior are monitored.</li>
+                  <li>Identified how emotional state and prior work experience influence recognition across distinct hazard types.</li>
+                  <li>Combining EEG, ECG, and VR yields more accurate hazard-recognition prediction than isolated signals.</li>
+                  <li>Recommends personalized VR safety training, wearable real-time sensors, and hazard-specific risk programs.</li>
+                </ul>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">VR Simulation</span>
+                  <span class="chip">EEG / ECG</span>
+                  <span class="chip">Safety Training</span>
+                  <span class="chip">Blender</span>
+                </div>
+              </article>
+
+              <article class="glass-card research-panel panel-3">
+                <span class="tag-pill">NIT Rourkela · Digital Twin</span>
+                <h3>Digital Twin-Based Safety Risk Assessment for a Laser Lithography Machine</h3>
+                <p class="research-summary">
+                  A real-time Unity Digital Twin of a laser lithography machine featuring five virtual sensors
+                  to monitor operating conditions and proactively evaluate safety risks.
+                </p>
+                <ul class="check-list">
+                  <li>Continuously monitors 5 virtual sensors: laser power, lens temperature, cooling, stage, and voltage conditions.</li>
+                  <li>Classifies machine state into safe, warning, and critical hazard zones in real time.</li>
+                  <li>Calculates RPN, Z-RPN, and Dynamic Risk Index (DRI) to track evolving safety risks dynamically.</li>
+                  <li>Includes a dynamic fault tree for root-cause analysis, VR inspection, and CSV logging.</li>
+                </ul>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">C#</span>
+                  <span class="chip">Digital Twin</span>
+                  <span class="chip">VR Inspection</span>
+                  <span class="chip">CSV Logging</span>
+                  <span class="chip">Fault Tree</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Showcase (Pure CSS Filters + Native <details> Expand) -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Selected Work</span>
+            <h2 class="section-title">Projects &amp; Creative Showcase</h2>
+            <p class="section-subtitle">
+              Filter by discipline below and click <strong>View Highlights</strong> on any card to expand details—powered purely by HTML &amp; CSS.
+            </p>
+          </div>
+
+          <div class="project-filter-wrap">
+            <input type="radio" name="proj-filter" id="f-all" class="filter-radio" checked />
+            <input type="radio" name="proj-filter" id="f-arvr" class="filter-radio" />
+            <input type="radio" name="proj-filter" id="f-game" class="filter-radio" />
+            <input type="radio" name="proj-filter" id="f-ai" class="filter-radio" />
+            <input type="radio" name="proj-filter" id="f-design" class="filter-radio" />
+
+            <div class="filter-bar">
+              <label for="f-all" class="filter-chip">All Work</label>
+              <label for="f-arvr" class="filter-chip">AR / VR</label>
+              <label for="f-game" class="filter-chip">3D &amp; Game</label>
+              <label for="f-ai" class="filter-chip">AI / CV</label>
+              <label for="f-design" class="filter-chip">UI/UX &amp; Design</label>
+            </div>
+
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <article class="project-card cat-arvr">
+                <div class="project-top">
+                  <div class="project-icon cyan" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
+                  </div>
+                  <span class="tag-pill">AR / VR</span>
+                </div>
+                <h3>Puri Temple — AR Recreation</h3>
+                <p>Detailed Augmented Reality recreation of the iconic Puri Temple focusing on architectural accuracy, texturing, and real-time spatial placement.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Blender 3D</span>
+                  <span class="chip">Unity</span>
+                  <span class="chip">AR</span>
+                  <span class="chip">Texturing</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Modelled and rendered architectural details for heritage fidelity.</li>
+                    <li>Optimized geometry &amp; textures for smooth real-time AR placement.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="project-card cat-arvr">
+                <div class="project-top">
+                  <div class="project-icon violet" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="10" width="7" height="11"/><rect x="14" y="4" width="7" height="17"/><path d="M10 14h4"/></svg>
+                  </div>
+                  <span class="tag-pill">AR / VR</span>
+                </div>
+                <h3>City Environment — VR Experience</h3>
+                <p>Immersive Virtual Reality cityscape featuring custom 3D asset creation, environment layout, and interactive end-to-end navigation.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">Blender 3D</span>
+                  <span class="chip">VR</span>
+                  <span class="chip">Level Design</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Built an interactive urban environment from concept to VR walkthrough.</li>
+                    <li>Focused on lighting, spatial composition, and smooth navigation flow.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="project-card cat-arvr">
+                <div class="project-top">
+                  <div class="project-icon emerald" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                  </div>
+                  <span class="tag-pill">AR / VR</span>
+                </div>
+                <h3>Laser Lithography Digital Twin</h3>
+                <p>NIT Rourkela research project: Unity Digital Twin with 5 virtual sensors, RPN/Z-RPN/DRI scoring, dynamic fault tree, and CSV logging.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">C#</span>
+                  <span class="chip">Digital Twin</span>
+                  <span class="chip">CSV</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Monitors laser power, lens temp, cooling, stage, and voltage live.</li>
+                    <li>Dynamic fault tree enables root-cause tracing and VR inspection.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="project-card cat-ai">
+                <div class="project-top">
+                  <div class="project-icon amber" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg>
+                  </div>
+                  <span class="tag-pill">AI / CV</span>
+                </div>
+                <h3>Real-Time MOSSE Object Tracker</h3>
+                <p>Lightweight Python &amp; OpenCV object tracker using FFT correlation filters—engineered for low-end hardware without needing GPUs.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Python</span>
+                  <span class="chip">OpenCV</span>
+                  <span class="chip">FFT</span>
+                  <span class="chip">Webcam ROI</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Manual ROI selection with high frame rates on CPU-only systems.</li>
+                    <li>Features initial red flash alert and vibrating bounding-box VFX.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="project-card cat-game">
+                <div class="project-top">
+                  <div class="project-icon rose" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+                  </div>
+                  <span class="tag-pill">3D &amp; Game</span>
+                </div>
+                <h3>3D Squid Game — Unity Workshop</h3>
+                <p>Hands-on Unity game development showcase led at NIST University covering 3D game mechanics, scene setup, and interactivity.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Unity</span>
+                  <span class="chip">C#</span>
+                  <span class="chip">3D Game</span>
+                  <span class="chip">Workshop Lead</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Demonstrated end-to-end 3D game design to college peers.</li>
+                    <li>Combined C# game logic with engaging visual presentation.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 6 -->
+              <article class="project-card cat-game">
+                <div class="project-top">
+                  <div class="project-icon cyan" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                  </div>
+                  <span class="tag-pill">3D &amp; Game</span>
+                </div>
+                <h3>Blender 3D Animation &amp; VFX Reel</h3>
+                <p>Collection of 10+ animated 3D projects spanning character animation, product showcases, and real-world footage VFX integration.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Blender 3D</span>
+                  <span class="chip">3D Animation</span>
+                  <span class="chip">VFX</span>
+                  <span class="chip">Rendering</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Presented concept-to-final-render showcase at NIST University.</li>
+                    <li>Practiced integrating 3D models into real-world and sample footage.</li>
+                  </ul>
+                </details>
+              </article>
+
+              <!-- Project 7 -->
+              <article class="project-card cat-design">
+                <div class="project-top">
+                  <div class="project-icon violet" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                  </div>
+                  <span class="tag-pill">UI/UX &amp; Design</span>
+                </div>
+                <h3>50+ Posters, Reels &amp; Brand Visuals</h3>
+                <p>Freelance graphic design and Club Multimedia collection spanning promotional posters, Instagram Reels, typography, and UI/UX concepts.</p>
+                <div class="chip-wrap">
+                  <span class="chip">Figma</span>
+                  <span class="chip">Adobe XD</span>
+                  <span class="chip">Photoshop</span>
+                  <span class="chip">Canva</span>
+                </div>
+                <details class="project-details">
+                  <summary>View Highlights</summary>
+                  <ul class="check-list">
+                    <li>Strong focus on visual composition, typography, and color theory.</li>
+                    <li>Created promotional media for college clubs and communities.</li>
+                  </ul>
+                </details>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Workshops -->
+      <section class="section section-alt" id="experience">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Journey</span>
+            <h2 class="section-title">Experience, Workshops &amp; Leadership</h2>
+            <p class="section-subtitle">
+              From research internships and freelance design to leading campus workshops in Blender and Unity.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item glass-card">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>Research Intern (AR/VR &amp; Digital Twin)</h3>
+                <span class="tag-pill">18 May – 17 July</span>
+              </div>
+              <div class="timeline-org">NIT Rourkela (NITRKL) · Internship</div>
+              <ul class="check-list">
+                <li>Contributed to three VR/Digital Twin safety studies using Unity, C#, and Blender.</li>
+                <li>Worked on VR hazard recognition research combining EEG, ECG, and emotional state analysis for urban roads and construction safety.</li>
+                <li>Built a Unity Digital Twin safety risk assessment framework for a laser lithography machine with 5 virtual sensors and CSV logging.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item glass-card">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>Project Lead — Blender 3D &amp; Unity Workshops</h3>
+                <span class="tag-pill">2026</span>
+              </div>
+              <div class="timeline-org">NIST University, Berhampur · Leadership</div>
+              <ul class="check-list">
+                <li>Led a Blender 3D workshop demonstrating modelling, animation, and workflow fundamentals.</li>
+                <li>Presented an end-to-end 3D project showcase from initial concept to final render for college peers.</li>
+                <li>Led a Unity Game Development workshop demonstrating the design of a 3D Squid Game.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item glass-card">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>Freelance Graphic Designer &amp; 3D Animator</h3>
+                <span class="tag-pill">2024 – Present</span>
+              </div>
+              <div class="timeline-org">Self &amp; College Projects · Freelance</div>
+              <ul class="check-list">
+                <li>Designed 50+ creative posters and promotional graphics with strong typography and visual composition.</li>
+                <li>Animated 10+ 3D projects in Blender including character animations and product showcases.</li>
+                <li>Created Instagram Reels, VFX practice shots, and promotional media for college communities.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item glass-card">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>Core Member — Club Multimedia</h3>
+                <span class="tag-pill">2025</span>
+              </div>
+              <div class="timeline-org">NIST University, Berhampur · Club &amp; Community</div>
+              <ul class="check-list">
+                <li>Collaborated on multimedia storytelling, visual design, and campus event promotion.</li>
+                <li>Supported peers exploring 3D graphics, video content, and creative digital tools.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Additional Info -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Capabilities</span>
+            <h2 class="section-title">Technical Skills &amp; Toolkit</h2>
+            <p class="section-subtitle">
+              Creative 3D &amp; design software paired with solid computer science fundamentals and developer tooling.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="glass-card">
+              <div class="skill-card-head">
+                <span class="skill-dot"></span>
+                <h3>AR / VR &amp; 3D Animation</h3>
+              </div>
+              <div class="chip-wrap">
+                <span class="chip">Blender 3D</span>
+                <span class="chip">3D Modeling</span>
+                <span class="chip">3D Animation</span>
+                <span class="chip">Unity</span>
+                <span class="chip">AR</span>
+                <span class="chip">VR</span>
+                <span class="chip">VFX</span>
+                <span class="chip">Digital Twin</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <div class="skill-card-head">
+                <span class="skill-dot violet"></span>
+                <h3>UI/UX &amp; Creative Design</h3>
+              </div>
+              <div class="chip-wrap">
+                <span class="chip">Figma</span>
+                <span class="chip">Adobe XD</span>
+                <span class="chip">Photoshop</span>
+                <span class="chip">Lightroom</span>
+                <span class="chip">Canva</span>
+                <span class="chip">Photoroom</span>
+                <span class="chip">Poster Design</span>
+                <span class="chip">Reels Editing</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <div class="skill-card-head">
+                <span class="skill-dot emerald"></span>
+                <h3>Programming &amp; AI / CV</h3>
+              </div>
+              <div class="chip-wrap">
+                <span class="chip">C</span>
+                <span class="chip">C++</span>
+                <span class="chip">C#</span>
+                <span class="chip">Java</span>
+                <span class="chip">Python</span>
+                <span class="chip">OpenCV</span>
+                <span class="chip">SQL</span>
+                <span class="chip">HTML</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <div class="skill-card-head">
+                <span class="skill-dot amber"></span>
+                <h3>Core CS &amp; Developer Tools</h3>
+              </div>
+              <div class="chip-wrap">
+                <span class="chip">DSA</span>
+                <span class="chip">OOP</span>
+                <span class="chip">Operating Systems</span>
+                <span class="chip">Debugging</span>
+                <span class="chip">VS Code</span>
+                <span class="chip">Git &amp; GitHub</span>
+                <span class="chip">Git Bash</span>
+                <span class="chip">Vim</span>
+                <span class="chip">Postman</span>
+                <span class="chip">Docker</span>
+                <span class="chip">MS Office</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="extras-grid">
+            <div class="glass-card">
+              <h3>Languages</h3>
+              <div class="chip-wrap">
+                <span class="chip"><strong>Odia</strong> · Native</span>
+                <span class="chip"><strong>Hindi</strong> · Proficient</span>
+                <span class="chip"><strong>Bengali</strong> · Proficient</span>
+                <span class="chip"><strong>English</strong> · Intermediate</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <h3>Operating Systems</h3>
+              <div class="chip-wrap">
+                <span class="chip">Windows</span>
+                <span class="chip">Ubuntu / Linux</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <h3>Interests &amp; Beyond Code</h3>
+              <div class="chip-wrap">
+                <span class="chip">Graphic Design &amp; VFX</span>
+                <span class="chip">Marketing Strategy</span>
+                <span class="chip">Playing Cricket</span>
+                <span class="chip">Reading Books (Harry Potter &amp; the Philosopher’s Stone)</span>
+                <span class="chip">Travelling</span>
+                <span class="chip">Blood Donation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section-alt" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow">Let’s Build Something</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">
+              Interested in AR/VR prototypes, 3D animations, UI/UX design, game development, or AI/ML collaborations?
+              Reach out directly or send a message below.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="glass-card">
+              <h3>Direct Contact</h3>
+              <p class="contact-lead">
+                Actively open to internships, research collaborations, and freelance creative projects.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-row">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:rohancharcha@gmail.com">rohancharcha@gmail.com</a>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918145983326">+91 8145983326</a>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-label">Location</span>
+                  <span>Ganjam, Odisha, India — 761008</span>
+                </div>
+              </div>
+
+              <div class="social-links">
+                <a class="social-pill" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a class="social-pill" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a class="social-pill" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+              </div>
+            </div>
+
+            <form
+              class="glass-card contact-form"
+              action="mailto:rohancharcha@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <h3>Send a Message</h3>
+              <div class="form-row">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="Name" placeholder="e.g. Priya Sharma" required />
+              </div>
+              <div class="form-row">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="Email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-row">
+                <label for="senderTopic">Topic</label>
+                <select id="senderTopic" name="Topic">
+                  <option value="AR/VR or Digital Twin Project">AR/VR or Digital Twin Project</option>
+                  <option value="3D Animation / Blender Work">3D Animation / Blender Work</option>
+                  <option value="UI/UX or Graphic Design">UI/UX or Graphic Design</option>
+                  <option value="Internship / Collaboration">Internship / Collaboration</option>
+                  <option value="General Inquiry">General Inquiry</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="Message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+              <p class="form-note">
+                Pure HTML form — opens your default email app addressed to <strong>rohancharcha@gmail.com</strong>.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2026 <strong>Rohan Charcha</strong>. Built with pure HTML &amp; CSS (zero JavaScript).</p>
+        <a href="#home" class="back-top">Back to top ↑</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
